@@ -181,7 +181,7 @@
       "args": {
         "condition": {
           "type": "variable",
-          "value": "504"
+          "value": "506"
         },
         "__collapseElse": false,
         "__disableElse": true
