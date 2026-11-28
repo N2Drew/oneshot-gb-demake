@@ -10,7 +10,7 @@
     {
       "command": "EVENT_COMMENT",
       "args": {
-        "text": "TODO: Check if enough travel ",
+        "text": "TODO: Check if not indoors and enough travel destinations discovered",
         "__collapse": false
       },
       "id": "5863138a-540c-4cc7-bb89-c9a9b1b7983b"

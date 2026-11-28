@@ -52,7 +52,7 @@
             "value": "V1"
           }
         },
-        "__collapse": false
+        "__collapse": true
       },
       "id": "6b3e2b2f-f2fb-45c1-a4b0-68d0ab1e23ed"
     },
@@ -645,7 +645,8 @@
         "value6": {
           "type": "constant",
           "value": "66228c8a-9408-4568-ac75-a65c9aff58b4"
-        }
+        },
+        "__collapse": false
       },
       "children": {
         "true0": [],
@@ -664,7 +665,7 @@
                     "text": [
                       "!S0!⑧①!S1!Niko dips the branch into the alcohol."
                     ],
-                    "__section": "behavior",
+                    "__section": "text",
                     "avatarId": "",
                     "avatarPos": "right",
                     "avatarX": 0,
@@ -1645,8 +1646,8 @@
                   "args": {
                     "customEventId": "00d02407-c478-416c-b567-f5dae50f50ff",
                     "$variable[V0]$": {
-                      "type": "variable",
-                      "value": "26"
+                      "type": "constant",
+                      "value": "b0ad87c5-0677-4604-89dc-9d19bc28b179"
                     }
                   },
                   "id": "f6195219-fecb-4c25-9b2f-ddfe547610c5"
