@@ -49,7 +49,7 @@
           "type": "eq",
           "valueA": {
             "type": "variable",
-            "value": "141"
+            "value": "13"
           },
           "valueB": {
             "type": "constant",
@@ -106,7 +106,7 @@
           {
             "command": "EVENT_SET_VALUE",
             "args": {
-              "variable": "141",
+              "variable": "13",
               "value": {
                 "type": "constant",
                 "value": "8330d850-54db-4723-a548-04abdf7afa66"

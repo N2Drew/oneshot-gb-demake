@@ -24,7 +24,7 @@
     {
       "command": "EVENT_SWITCH",
       "args": {
-        "variable": "141",
+        "variable": "13",
         "choices": 2,
         "__collapseCase0": false,
         "value0": {
@@ -287,7 +287,7 @@
                 {
                   "command": "EVENT_SET_VALUE",
                   "args": {
-                    "variable": "141",
+                    "variable": "13",
                     "value": {
                       "type": "constant",
                       "value": "28e984d4-4d78-4eeb-97a6-afbdb6999626"

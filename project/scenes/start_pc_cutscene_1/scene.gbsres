@@ -133,10 +133,10 @@
           {
             "command": "EVENT_SET_VALUE",
             "args": {
-              "variable": "141",
+              "variable": "13",
               "value": {
-                "type": "number",
-                "value": 0
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
               },
               "__collapse": true
             },

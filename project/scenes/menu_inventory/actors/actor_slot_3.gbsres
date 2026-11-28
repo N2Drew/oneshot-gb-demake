@@ -29,7 +29,7 @@
         },
         "$variable[V0]$": {
           "type": "variable",
-          "value": "131"
+          "value": "3"
         }
       }
     },
@@ -38,7 +38,7 @@
       "args": {
         "$variable[V0]$": {
           "type": "variable",
-          "value": "131"
+          "value": "3"
         }
       }
     }

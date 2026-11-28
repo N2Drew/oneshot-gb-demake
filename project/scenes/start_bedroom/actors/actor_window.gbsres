@@ -28,7 +28,7 @@
           "type": "eq",
           "valueA": {
             "type": "variable",
-            "value": "141"
+            "value": "13"
           },
           "valueB": {
             "type": "constant",

@@ -12,7 +12,7 @@
       "args": {
         "$variable[V0]$": {
           "type": "variable",
-          "value": "134"
+          "value": "6"
         }
       }
     }
