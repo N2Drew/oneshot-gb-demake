@@ -3,7 +3,7 @@
   "id": "9c8e0f85-d89e-4f27-9a3e-d1eb20b5b4ca",
   "_index": 9,
   "type": "TOPDOWN",
-  "name": "Start Living Room",
+  "name": "start_living_room",
   "symbol": "scene_start_living_room",
   "x": 424,
   "y": 848,

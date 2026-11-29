@@ -4,7 +4,7 @@
   "_index": 0,
   "symbol": "actor_map_controls_2",
   "prefabId": "8969f767-9ea4-4321-9f42-8806e5ae35a5",
-  "name": "Actor Map Controls",
+  "name": "actor_map_controls",
   "coordinateType": "tiles",
   "x": 17,
   "y": 16,

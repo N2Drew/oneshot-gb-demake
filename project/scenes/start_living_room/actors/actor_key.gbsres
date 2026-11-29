@@ -4,7 +4,7 @@
   "_index": 9,
   "symbol": "actor_key",
   "prefabId": "",
-  "name": "Actor Key",
+  "name": "actor_key",
   "coordinateType": "tiles",
   "x": 35,
   "y": 14,

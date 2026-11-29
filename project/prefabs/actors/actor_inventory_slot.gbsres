@@ -1,7 +1,7 @@
 {
   "_resourceType": "actorPrefab",
   "id": "96a2d993-f943-414c-a886-15d42ee1c05c",
-  "name": "Actor Inventory Slot",
+  "name": "actor_inventory_slot",
   "frame": 0,
   "animate": false,
   "spriteSheetId": "8a6404ac-997d-4a82-b1b1-7b8b9fd678b0",

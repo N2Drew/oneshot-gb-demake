@@ -4,7 +4,7 @@
   "_index": 4,
   "symbol": "actor_bed",
   "prefabId": "",
-  "name": "Actor Bed",
+  "name": "actor_bed",
   "coordinateType": "tiles",
   "x": 14,
   "y": 13,

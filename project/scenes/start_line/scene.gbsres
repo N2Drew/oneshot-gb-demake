@@ -3,7 +3,7 @@
   "id": "6b7c9b33-438b-4e96-9869-c43412d4aae4",
   "_index": 6,
   "type": "TOPDOWN",
-  "name": "Start Line",
+  "name": "start_line",
   "symbol": "scene_start_line",
   "x": 424,
   "y": 368,

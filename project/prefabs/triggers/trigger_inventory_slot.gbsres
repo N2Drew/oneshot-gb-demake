@@ -1,7 +1,7 @@
 {
   "_resourceType": "triggerPrefab",
   "id": "bee98a3f-3fa7-4cbe-bd41-49d78ce850ea",
-  "name": "Trigger Inventory Slot",
+  "name": "trigger_inventory_slot",
   "script": [
     {
       "command": "EVENT_CALL_CUSTOM_EVENT",

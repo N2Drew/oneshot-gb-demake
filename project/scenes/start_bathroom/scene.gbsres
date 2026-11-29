@@ -3,7 +3,7 @@
   "id": "5cb11e56-10ff-418f-bb0f-2de4d5aaaaab",
   "_index": 8,
   "type": "TOPDOWN",
-  "name": "Start Bathroom",
+  "name": "start_bathroom",
   "symbol": "scene_start_bathroom",
   "x": 144,
   "y": 608,

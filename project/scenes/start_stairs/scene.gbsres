@@ -3,7 +3,7 @@
   "id": "baddd3ed-511c-4206-b7d5-d5f4b17e2333",
   "_index": 10,
   "type": "PLATFORM",
-  "name": "Start Stairs",
+  "name": "start_stairs",
   "symbol": "scene_start_stairs",
   "x": 928,
   "y": 896,

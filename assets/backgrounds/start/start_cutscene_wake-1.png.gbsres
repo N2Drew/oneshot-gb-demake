@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "cfc9f2c0-cbdb-4ec1-b2f7-0a3082ffd380",
+  "name": "start/start_cutscene_wake-1",
+  "symbol": "bg_start_cutscene_wake_1",
+  "tileColors": "",
+  "filename": "start/start_cutscene_wake-1.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

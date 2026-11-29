@@ -4,7 +4,7 @@
   "_index": 2,
   "symbol": "actor_bookshelf",
   "prefabId": "",
-  "name": "Actor Bookshelf",
+  "name": "actor_bookshelf",
   "coordinateType": "tiles",
   "x": 24,
   "y": 12,

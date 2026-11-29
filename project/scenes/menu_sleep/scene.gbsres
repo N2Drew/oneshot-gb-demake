@@ -2,7 +2,7 @@
   "_resourceType": "scene",
   "id": "d116597d-e432-471a-9909-9695d6a55a81",
   "_index": 26,
-  "name": "Menu Sleep",
+  "name": "menu_sleep",
   "backgroundId": "7d33b5fb-f3b4-45be-8ae3-f267eccd7c11",
   "tilesetId": "",
   "width": 20,

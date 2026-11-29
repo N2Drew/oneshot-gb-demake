@@ -4,7 +4,7 @@
   "_index": 4,
   "symbol": "actor_table",
   "prefabId": "",
-  "name": "Actor Table",
+  "name": "actor_table",
   "coordinateType": "tiles",
   "x": 42,
   "y": 22,

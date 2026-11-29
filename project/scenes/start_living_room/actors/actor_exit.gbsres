@@ -4,7 +4,7 @@
   "_index": 7,
   "symbol": "actor_exit",
   "prefabId": "",
-  "name": "Actor Exit",
+  "name": "actor_exit",
   "coordinateType": "tiles",
   "x": 13,
   "y": 13,

@@ -4,7 +4,7 @@
   "_index": 2,
   "symbol": "actor_sink",
   "prefabId": "",
-  "name": "Actor Sink",
+  "name": "actor_sink",
   "coordinateType": "tiles",
   "x": 15,
   "y": 12,

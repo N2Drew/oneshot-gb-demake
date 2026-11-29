@@ -1,7 +1,7 @@
 {
   "_resourceType": "trigger",
   "id": "528b18d8-6b4d-4134-bfe9-89786eeb7792",
-  "name": "Trigger Reflection",
+  "name": "trigger_reflection",
   "prefabId": "",
   "x": 14,
   "y": 12,

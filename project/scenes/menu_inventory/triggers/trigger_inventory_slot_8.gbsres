@@ -1,0 +1,25 @@
+{
+  "_resourceType": "trigger",
+  "id": "2762c22e-0eeb-4022-8f76-ec42f37ce009",
+  "name": "trigger_inventory_slot_8",
+  "prefabId": "bee98a3f-3fa7-4cbe-bd41-49d78ce850ea",
+  "x": 2,
+  "y": 11,
+  "symbol": "inventory_slot_8",
+  "prefabScriptOverrides": {
+    "630c93b3-ded2-4ac0-a452-a0559942452c": {
+      "id": "630c93b3-ded2-4ac0-a452-a0559942452c",
+      "args": {
+        "$variable[V0]$": {
+          "type": "variable",
+          "value": "8"
+        }
+      }
+    }
+  },
+  "width": 1,
+  "height": 1,
+  "script": [],
+  "leaveScript": [],
+  "_index": 8
+}

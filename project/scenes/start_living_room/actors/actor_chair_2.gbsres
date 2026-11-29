@@ -1,7 +1,7 @@
 {
   "_resourceType": "actor",
   "id": "58e6a69d-600b-4142-87ed-2fe5319ddfc2",
-  "name": "Actor Chair 2",
+  "name": "actor_chair_2",
   "frame": 0,
   "animate": false,
   "spriteSheetId": "8a6404ac-997d-4a82-b1b1-7b8b9fd678b0",

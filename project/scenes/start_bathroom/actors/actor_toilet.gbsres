@@ -4,7 +4,7 @@
   "_index": 3,
   "symbol": "actor_toilet",
   "prefabId": "",
-  "name": "Actor Toilet",
+  "name": "actor_toilet",
   "coordinateType": "tiles",
   "x": 11,
   "y": 12,

@@ -83,123 +83,123 @@
     },
     {
       "id": "144",
-      "name": "Map 0 Door Controller",
-      "symbol": "var_map_0_door_controller"
+      "name": "map_0_door_handle",
+      "symbol": "var_map_0_door_handle"
     },
     {
       "id": "145",
-      "name": "Map 1 Event Index",
-      "symbol": "var_map_1_event_index"
+      "name": "map_1_event_counter",
+      "symbol": "var_map_1_event_counter"
     },
     {
       "id": "146",
-      "name": "Map 2 Item Flags",
+      "name": "map_2_item_flags",
       "symbol": "var_map_2_item_flags"
     },
     {
       "id": "147",
-      "name": "Map 3 Save Controller",
+      "name": "map_3_save_controller",
       "symbol": "var_map_3_save_controller"
     },
     {
       "id": "148",
-      "name": "Map 4 Placeholder",
-      "symbol": "var_map_4_placeholder"
+      "name": "map_4_buffer",
+      "symbol": "var_map_4_buffer"
     },
     {
       "id": "149",
-      "name": "Map 5 Placeholder",
-      "symbol": "var_map_5_placeholder"
+      "name": "map_5_buffer",
+      "symbol": "var_map_5_buffer"
     },
     {
       "id": "150",
-      "name": "Map 6 Placeholder",
-      "symbol": "var_map_6_placeholder"
+      "name": "map_6_buffer",
+      "symbol": "var_map_6_buffer"
     },
     {
       "id": "151",
-      "name": "Map 7 Placeholder",
-      "symbol": "var_map_7_placeholer"
+      "name": "map_7_buffer",
+      "symbol": "var_map_7_buffer"
     },
     {
       "id": "496",
-      "name": "Array 0 Current Index",
+      "name": "array_0_current_index",
       "symbol": "var_array_0_current_index"
     },
     {
       "id": "497",
-      "name": "Array 1 Items Start",
+      "name": "array_1_items_start",
       "symbol": "var_array_1_items_start"
     },
     {
       "id": "498",
-      "name": "Array 2 Items Size",
+      "name": "array_2_items_size",
       "symbol": "var_array_2_items_size"
     },
     {
       "id": "499",
-      "name": "Array 3 Inventory Start",
+      "name": "array_3_inventory_start",
       "symbol": "var_array_3_inventory_start"
     },
     {
       "id": "500",
-      "name": "Array 4 Inventory Size",
+      "name": "array_4_inventory_size",
       "symbol": "var_array_4_inventory_size"
     },
     {
       "id": "501",
-      "name": "Array 5 Inventory Count",
+      "name": "array_5_inventory_count",
       "symbol": "var_array_5_inventory_count"
     },
     {
       "id": "502",
-      "name": "Array 6 Placeholder",
-      "symbol": "var_array_6_placeholder"
+      "name": "array_6_buffer",
+      "symbol": "var_array_6_buffer"
     },
     {
       "id": "503",
-      "name": "Array 7 Placeholder",
-      "symbol": "var_array_7_placeholder"
+      "name": "array_7_buffer",
+      "symbol": "var_array_7_buffer"
     },
     {
       "id": "504",
-      "name": "Temporary 0",
-      "symbol": "var_temporary_0"
+      "name": "temp_0_global",
+      "symbol": "var_temp_0_global"
     },
     {
       "id": "505",
-      "name": "Temporary 1",
-      "symbol": "var_temporary_1"
+      "name": "temp_1_global",
+      "symbol": "var_temp_1_global"
     },
     {
       "id": "506",
-      "name": "Temporary 2",
-      "symbol": "var_temporary_2"
+      "name": "temp_2_global",
+      "symbol": "var_temp_2_global"
     },
     {
       "id": "507",
-      "name": "Temporary 3",
-      "symbol": "var_temporary_3"
+      "name": "temp_3_global",
+      "symbol": "var_temp_3_global"
     },
     {
       "id": "508",
-      "name": "Temporary 4",
-      "symbol": "var_temporary_4"
+      "name": "temp_4_global",
+      "symbol": "var_temp_4_global"
     },
     {
       "id": "509",
-      "name": "Temporary 5",
-      "symbol": "var_temporary_5"
+      "name": "temp_5_global",
+      "symbol": "var_temp_5_global"
     },
     {
       "id": "510",
-      "name": "Temporary 6",
-      "symbol": "var_temporary_6"
+      "name": "temp_6_global",
+      "symbol": "var_temp_6_global"
     },
     {
       "id": "511",
-      "name": "Temporary 7",
-      "symbol": "var_temporary_7"
+      "name": "temp_7_global",
+      "symbol": "var_temp_7_global"
     }
   ],
   "constants": [

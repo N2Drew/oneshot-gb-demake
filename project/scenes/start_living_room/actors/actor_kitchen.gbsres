@@ -4,7 +4,7 @@
   "_index": 3,
   "symbol": "actor_kitchen",
   "prefabId": "",
-  "name": "Actor Kitchen",
+  "name": "actor_kitchen",
   "coordinateType": "tiles",
   "x": 33,
   "y": 21,

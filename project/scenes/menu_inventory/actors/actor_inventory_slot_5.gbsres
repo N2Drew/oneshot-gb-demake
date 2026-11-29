@@ -1,0 +1,52 @@
+{
+  "_resourceType": "actor",
+  "id": "6e54c5d6-9715-4a2a-b7a7-294c45f80594",
+  "_index": 5,
+  "symbol": "actor_inventory_slot_5",
+  "prefabId": "96a2d993-f943-414c-a886-15d42ee1c05c",
+  "name": "actor_inventory_slot_5",
+  "coordinateType": "tiles",
+  "x": 7,
+  "y": 7,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "e028db32-8c85-4fa1-ac90-c2e619a71cca",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {
+    "0e0444ac-5f7a-425c-842d-48205c014b81": {
+      "id": "0e0444ac-5f7a-425c-842d-48205c014b81",
+      "args": {
+        "$variable[V1]$": {
+          "type": "number",
+          "value": 5
+        },
+        "$variable[V0]$": {
+          "type": "variable",
+          "value": "5"
+        }
+      }
+    },
+    "ebecb20b-4bda-4dd3-8ec8-e399162cfd17": {
+      "id": "ebecb20b-4bda-4dd3-8ec8-e399162cfd17",
+      "args": {
+        "$variable[V0]$": {
+          "type": "variable",
+          "value": "5"
+        }
+      }
+    }
+  },
+  "script": [],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

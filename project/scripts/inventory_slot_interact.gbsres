@@ -1,0 +1,278 @@
+{
+  "_resourceType": "script",
+  "id": "9dc314fa-463a-4884-b925-fa77e1f3367c",
+  "name": "inventory_slot_interact",
+  "description": "",
+  "variables": {
+    "V0": {
+      "id": "V0",
+      "name": "item_id",
+      "passByReference": false
+    },
+    "V1": {
+      "id": "V1",
+      "name": "slot_id",
+      "passByReference": false
+    }
+  },
+  "actors": {
+    "0": {
+      "id": "0",
+      "name": "current_slot"
+    }
+  },
+  "symbol": "inventory_slot_interact",
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "ne",
+          "valueA": {
+            "type": "variable",
+            "value": "V0"
+          },
+          "valueB": {
+            "type": "constant",
+            "value": "8330d850-54db-4723-a548-04abdf7afa66"
+          }
+        },
+        "__collapseElse": true,
+        "__comment": false,
+        "__disableElse": true,
+        "__collapse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_IF",
+            "args": {
+              "condition": {
+                "type": "eq",
+                "valueA": {
+                  "type": "variable",
+                  "value": "V0"
+                },
+                "valueB": {
+                  "type": "variable",
+                  "value": "13"
+                }
+              },
+              "__collapseElse": false,
+              "__collapse": false,
+              "__comment": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_ACTOR_SET_STATE",
+                  "args": {
+                    "actorId": "0",
+                    "spriteStateId": "",
+                    "loopAnim": false,
+                    "__collapse": true
+                  },
+                  "id": "d6a7b9d2-3a10-46f4-8917-96bc4ce459bc"
+                },
+                {
+                  "command": "EVENT_SET_VALUE",
+                  "args": {
+                    "variable": "13",
+                    "value": {
+                      "type": "constant",
+                      "value": "8330d850-54db-4723-a548-04abdf7afa66"
+                    },
+                    "__collapse": true
+                  },
+                  "id": "d716e07a-4e09-4d62-b049-89bc9b40736f"
+                }
+              ],
+              "false": [
+                {
+                  "command": "EVENT_IF",
+                  "args": {
+                    "condition": {
+                      "type": "eq",
+                      "valueA": {
+                        "type": "variable",
+                        "value": "13"
+                      },
+                      "valueB": {
+                        "type": "constant",
+                        "value": "8330d850-54db-4723-a548-04abdf7afa66"
+                      }
+                    },
+                    "__collapseElse": false
+                  },
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "0",
+                          "spriteStateId": "Selected",
+                          "loopAnim": false,
+                          "__collapse": true
+                        },
+                        "id": "76c73166-e43d-45c2-9b5d-10aea7986e7f"
+                      },
+                      {
+                        "command": "EVENT_SET_VALUE",
+                        "args": {
+                          "variable": "13",
+                          "value": {
+                            "type": "variable",
+                            "value": "V0"
+                          },
+                          "__collapse": true
+                        },
+                        "id": "d63d5ebe-9b32-478a-ace7-fecdce289138"
+                      }
+                    ],
+                    "false": [
+                      {
+                        "command": "EVENT_ACTOR_SET_STATE",
+                        "args": {
+                          "actorId": "0",
+                          "spriteStateId": "Selected",
+                          "loopAnim": false,
+                          "__collapse": true,
+                          "__comment": false
+                        },
+                        "id": "a68937da-7bb6-4316-9548-5ba207f2233e"
+                      },
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "lt",
+                            "valueA": {
+                              "type": "variable",
+                              "value": "13"
+                            },
+                            "valueB": {
+                              "type": "variable",
+                              "value": "V0"
+                            }
+                          },
+                          "__collapseElse": false
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_CALL_CUSTOM_EVENT",
+                              "args": {
+                                "customEventId": "a0d069ed-a0f9-43db-9d89-63baa12e656a",
+                                "$variable[V0]$": {
+                                  "type": "variable",
+                                  "value": "13"
+                                },
+                                "$variable[V1]$": {
+                                  "type": "variable",
+                                  "value": "V0"
+                                },
+                                "__collapse": true
+                              },
+                              "id": "1204b4e6-85f7-425f-8b6f-a34dc3a56800"
+                            }
+                          ],
+                          "false": [
+                            {
+                              "command": "EVENT_CALL_CUSTOM_EVENT",
+                              "args": {
+                                "customEventId": "a0d069ed-a0f9-43db-9d89-63baa12e656a",
+                                "$variable[V0]$": {
+                                  "type": "variable",
+                                  "value": "V0"
+                                },
+                                "$variable[V1]$": {
+                                  "type": "variable",
+                                  "value": "13"
+                                },
+                                "__collapse": true
+                              },
+                              "id": "7309c6ec-adc8-4700-a6d6-4adbb7f96d21"
+                            }
+                          ]
+                        },
+                        "id": "b2b7d916-36a8-4d2e-ba47-ab7bac10774f"
+                      },
+                      {
+                        "command": "EVENT_GROUP",
+                        "args": {},
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SET_VALUE",
+                              "args": {
+                                "variable": "13",
+                                "value": {
+                                  "type": "constant",
+                                  "value": "8330d850-54db-4723-a548-04abdf7afa66"
+                                },
+                                "__collapse": true
+                              },
+                              "id": "3ef40d60-dd47-458e-9f24-a4b7de3b2a3f"
+                            },
+                            {
+                              "command": "GUD_EVENT_CALL_SCENE_INIT",
+                              "args": {
+                                "__collapse": true,
+                                "__comment": false
+                              },
+                              "id": "ffd6c3c2-a2a6-4ee6-87db-72582838f3b8"
+                            },
+                            {
+                              "command": "EVENT_CALL_CUSTOM_EVENT",
+                              "args": {
+                                "customEventId": "4d015382-3770-4328-9b02-aa71bd0c4276",
+                                "$variable[V0]$": {
+                                  "type": "add",
+                                  "valueA": {
+                                    "type": "variable",
+                                    "value": "499"
+                                  },
+                                  "valueB": {
+                                    "type": "variable",
+                                    "value": "V1"
+                                  }
+                                },
+                                "$variable[V1]$": {
+                                  "type": "variable",
+                                  "value": "506"
+                                },
+                                "__collapse": true
+                              },
+                              "id": "f2065c3e-71e2-4f6d-9706-80da6d02115d"
+                            },
+                            {
+                              "command": "EVENT_CALL_CUSTOM_EVENT",
+                              "args": {
+                                "customEventId": "d9441eca-5fd8-41f1-acc2-2e949d5b118f",
+                                "$variable[V0]$": {
+                                  "type": "variable",
+                                  "value": "506"
+                                },
+                                "__collapse": true
+                              },
+                              "id": "2e18dac0-6898-4446-9716-08a4691d8859"
+                            }
+                          ]
+                        },
+                        "id": "329d3b0c-faf1-438b-8365-d3661547c011"
+                      }
+                    ]
+                  },
+                  "id": "6b7f7822-e766-4e5a-8a51-8f4397b7b291"
+                }
+              ]
+            },
+            "id": "3620980b-2b46-44a0-8fc0-4dcdde98772d"
+          }
+        ],
+        "false": []
+      },
+      "id": "b0f7d210-6acb-410a-9ce8-87e337558f27"
+    }
+  ]
+}

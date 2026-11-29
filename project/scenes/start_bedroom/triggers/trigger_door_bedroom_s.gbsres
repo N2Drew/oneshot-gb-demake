@@ -1,0 +1,235 @@
+{
+  "_resourceType": "trigger",
+  "id": "965bddcb-973b-4fbd-a239-7e7850bb1988",
+  "name": "trigger_door_bedroom_s",
+  "prefabId": "",
+  "x": 23,
+  "y": 17,
+  "symbol": "trigger_door_bedroom_s",
+  "prefabScriptOverrides": {
+    "4b1e612a-db4a-4c14-bf9b-d67b8a914ca3": {
+      "id": "4b1e612a-db4a-4c14-bf9b-d67b8a914ca3",
+      "args": {
+        "sceneId": "9c8e0f85-d89e-4f27-9a3e-d1eb20b5b4ca",
+        "x": {
+          "type": "number",
+          "value": 23
+        },
+        "y": {
+          "type": "number",
+          "value": 12
+        },
+        "direction": "down"
+      }
+    }
+  },
+  "width": 2,
+  "height": 1,
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "lt",
+          "valueA": {
+            "type": "variable",
+            "value": "145"
+          },
+          "valueB": {
+            "type": "number",
+            "value": 3
+          }
+        },
+        "__collapseElse": false
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "$self$",
+              "speed": 255,
+              "__collapse": true
+            },
+            "id": "4dd6bf8b-360b-490b-ad4c-2413c025ddc9"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_FRAME",
+            "args": {
+              "actorId": "$self$",
+              "frame": {
+                "type": "number",
+                "value": 1
+              },
+              "__collapse": true
+            },
+            "id": "69160ffd-8e41-43bc-aebc-03aa7789a300"
+          },
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "__presetId": "66daa8c4-fccf-49af-ac10-8cf4e0aa5805",
+              "text": [
+                "!S0!⑧⑧⑧⑧⑧③!S1![ The door is locked. ]"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 1,
+              "maxHeight": 2,
+              "textX": 0,
+              "textY": 0,
+              "textHeight": 2,
+              "position": "top",
+              "clearPrevious": true,
+              "showFrame": false,
+              "speedIn": -3,
+              "speedOut": -3,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "e420d37c-f7a1-447e-bdc0-9e81670325ad"
+          },
+          {
+            "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
+            "args": {
+              "actorId": "$self$",
+              "speed": 15,
+              "__collapse": true
+            },
+            "id": "c4560c23-d9c9-4a61-830c-1d7cf1c9ab47"
+          }
+        ],
+        "false": [
+          {
+            "command": "EVENT_THREAD_START",
+            "args": {
+              "variable": "T0",
+              "__scriptTabs": "true",
+              "__collapse": false,
+              "__comment": false
+            },
+            "children": {
+              "true": [
+                {
+                  "command": "EVENT_LOOP",
+                  "args": {},
+                  "children": {
+                    "true": [
+                      {
+                        "command": "EVENT_IF",
+                        "args": {
+                          "condition": {
+                            "type": "and",
+                            "valueA": {
+                              "type": "eq",
+                              "valueA": {
+                                "type": "property",
+                                "target": "player",
+                                "property": "direction"
+                              },
+                              "valueB": {
+                                "type": "direction",
+                                "value": "down"
+                              }
+                            },
+                            "valueB": {
+                              "type": "and",
+                              "valueA": {
+                                "type": "eq",
+                                "valueA": {
+                                  "type": "property",
+                                  "target": "player",
+                                  "property": "xpos"
+                                },
+                                "valueB": {
+                                  "type": "number",
+                                  "value": 23
+                                }
+                              },
+                              "valueB": {
+                                "type": "eq",
+                                "valueA": {
+                                  "type": "property",
+                                  "target": "player",
+                                  "property": "ypos"
+                                },
+                                "valueB": {
+                                  "type": "number",
+                                  "value": 17
+                                }
+                              }
+                            }
+                          },
+                          "__collapseElse": true,
+                          "__disableElse": true
+                        },
+                        "children": {
+                          "true": [
+                            {
+                              "command": "EVENT_SWITCH_SCENE",
+                              "args": {
+                                "sceneId": "9c8e0f85-d89e-4f27-9a3e-d1eb20b5b4ca",
+                                "x": {
+                                  "type": "number",
+                                  "value": 23
+                                },
+                                "y": {
+                                  "type": "number",
+                                  "value": 12
+                                },
+                                "direction": "down",
+                                "fadeSpeed": 1,
+                                "__collapse": true
+                              },
+                              "id": "04ce6b6a-e715-4106-84ee-69a596c1f7c9",
+                              "children": {}
+                            }
+                          ],
+                          "false": []
+                        },
+                        "id": "c0320b7e-4053-41b4-b2d3-9026accfd6bc"
+                      },
+                      {
+                        "command": "EVENT_WAIT",
+                        "args": {
+                          "time": {
+                            "type": "number",
+                            "value": 0.1
+                          },
+                          "frames": {
+                            "type": "number",
+                            "value": 30
+                          },
+                          "__collapse": true
+                        },
+                        "id": "ff479476-7a4c-4bba-bb25-38a94388ed03",
+                        "children": {}
+                      }
+                    ]
+                  },
+                  "id": "7db75af0-0c50-4054-b4c7-5b8a0b4c8674"
+                }
+              ]
+            },
+            "id": "cfd63738-192b-4380-9c51-0da0a7957eb5"
+          }
+        ]
+      },
+      "id": "63d391e7-652b-4115-933f-8751c64fabee"
+    }
+  ],
+  "leaveScript": [
+    {
+      "command": "EVENT_THREAD_STOP",
+      "args": {
+        "variable": "T0"
+      },
+      "id": "f015d743-9df8-448c-8a34-0efbbfa93b78",
+      "children": {}
+    }
+  ],
+  "_index": 1
+}

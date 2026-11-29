@@ -3,7 +3,7 @@
   "id": "99b7db6a-f742-4ec6-811d-af7b24d18c21",
   "_index": 0,
   "type": "TOPDOWN",
-  "name": "Menu Inventory",
+  "name": "menu_inventory",
   "symbol": "scene_menu_inventory",
   "x": 1164,
   "y": 30,
