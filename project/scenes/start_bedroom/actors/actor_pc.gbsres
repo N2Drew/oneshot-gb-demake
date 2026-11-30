@@ -28,7 +28,7 @@
           "type": "lt",
           "valueA": {
             "type": "variable",
-            "value": "145"
+            "value": "499"
           },
           "valueB": {
             "type": "number",

@@ -125,7 +125,7 @@
           {
             "command": "EVENT_INC_VALUE",
             "args": {
-              "variable": "145",
+              "variable": "499",
               "__collapse": true
             },
             "id": "d975533d-2697-47ef-850e-a53b402cced3"

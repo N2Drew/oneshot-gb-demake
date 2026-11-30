@@ -24,7 +24,7 @@
           "type": "eq",
           "valueA": {
             "type": "variable",
-            "value": "145"
+            "value": "499"
           },
           "valueB": {
             "type": "number",
@@ -47,7 +47,7 @@
           {
             "command": "EVENT_INC_VALUE",
             "args": {
-              "variable": "145",
+              "variable": "499",
               "__collapse": true
             },
             "id": "c4828d85-67b5-4505-84d1-f2de6b5ff33d"
@@ -353,7 +353,7 @@
           "type": "gt",
           "valueA": {
             "type": "variable",
-            "value": "145"
+            "value": "499"
           },
           "valueB": {
             "type": "number",
@@ -564,7 +564,7 @@
           "type": "eq",
           "valueA": {
             "type": "variable",
-            "value": "145"
+            "value": "499"
           },
           "valueB": {
             "type": "number",
@@ -581,7 +581,7 @@
           {
             "command": "EVENT_INC_VALUE",
             "args": {
-              "variable": "145",
+              "variable": "499",
               "__collapse": true
             },
             "id": "bbc0de3d-9ee9-4dc6-ac30-7af1a87141a1"

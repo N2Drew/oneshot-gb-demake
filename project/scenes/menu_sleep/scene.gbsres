@@ -22,7 +22,7 @@
       "args": {
         "condition": {
           "type": "variable",
-          "value": "147"
+          "value": "498"
         },
         "__collapseElse": false,
         "__disableElse": true
@@ -32,7 +32,7 @@
           {
             "command": "EVENT_SET_VALUE",
             "args": {
-              "variable": "147",
+              "variable": "498",
               "value": {
                 "type": "false"
               },

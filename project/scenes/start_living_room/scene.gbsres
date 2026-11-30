@@ -24,7 +24,7 @@
           "type": "eq",
           "valueA": {
             "type": "variable",
-            "value": "145"
+            "value": "499"
           },
           "valueB": {
             "type": "number",
@@ -40,7 +40,7 @@
           {
             "command": "EVENT_INC_VALUE",
             "args": {
-              "variable": "145",
+              "variable": "499",
               "__collapse": true
             },
             "id": "9ef440ea-cae4-4023-8b5a-c27d16bdcebe"

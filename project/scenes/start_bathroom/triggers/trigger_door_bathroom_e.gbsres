@@ -115,7 +115,7 @@
     {
       "command": "EVENT_THREAD_START",
       "args": {
-        "variable": "T0",
+        "variable": "497",
         "__scriptTabs": "true"
       },
       "children": {
@@ -228,7 +228,7 @@
     {
       "command": "EVENT_THREAD_STOP",
       "args": {
-        "variable": "T0"
+        "variable": "497"
       },
       "id": "0d6d3e96-b2bb-40d1-a0ae-ed6760783a58",
       "children": {}

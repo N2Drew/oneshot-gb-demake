@@ -35,7 +35,7 @@
         "customEventId": "7cc91818-c180-4891-882d-6a38fc7cc1ce",
         "$variable[V0]$": {
           "type": "variable",
-          "value": "128"
+          "value": "0"
         }
       },
       "id": "ebecb20b-4bda-4dd3-8ec8-e399162cfd17"

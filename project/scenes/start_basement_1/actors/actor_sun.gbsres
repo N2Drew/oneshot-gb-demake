@@ -44,7 +44,7 @@
     {
       "command": "EVENT_ADD_FLAGS",
       "args": {
-        "variable": "146",
+        "variable": "500",
         "flag1": true,
         "flag2": false,
         "flag3": false,
@@ -88,7 +88,7 @@
     {
       "command": "EVENT_IF_FLAGS_COMPARE",
       "args": {
-        "variable": "146",
+        "variable": "500",
         "flag": 0,
         "__collapseElse": true,
         "__disableElse": true,

@@ -65,7 +65,7 @@
           {
             "command": "EVENT_INC_VALUE",
             "args": {
-              "variable": "145",
+              "variable": "499",
               "__collapse": true
             },
             "id": "8d63fab0-5db4-453c-bd98-b655ac999965"
@@ -151,7 +151,7 @@
           "type": "gt",
           "valueA": {
             "type": "variable",
-            "value": "145"
+            "value": "499"
           },
           "valueB": {
             "type": "number",
@@ -165,7 +165,7 @@
           {
             "command": "EVENT_THREAD_START",
             "args": {
-              "variable": "T0",
+              "variable": "497",
               "__scriptTabs": "true",
               "__comment": false
             },
@@ -342,7 +342,7 @@
     {
       "command": "EVENT_THREAD_STOP",
       "args": {
-        "variable": "T0"
+        "variable": "497"
       },
       "id": "d0d1cb21-6334-405a-a50b-6ef084766d4e",
       "children": {}

@@ -33,7 +33,7 @@
           "type": "lt",
           "valueA": {
             "type": "variable",
-            "value": "145"
+            "value": "499"
           },
           "valueB": {
             "type": "number",
@@ -106,7 +106,7 @@
           {
             "command": "EVENT_THREAD_START",
             "args": {
-              "variable": "T0",
+              "variable": "497",
               "__scriptTabs": "true",
               "__collapse": false,
               "__comment": false
@@ -225,7 +225,7 @@
     {
       "command": "EVENT_THREAD_STOP",
       "args": {
-        "variable": "T0"
+        "variable": "497"
       },
       "id": "f015d743-9df8-448c-8a34-0efbbfa93b78",
       "children": {}

@@ -8,212 +8,431 @@
   "symbol": "etc_game_init",
   "script": [
     {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "0",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "0",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "7239aa88-5e10-49fb-98d7-6cda5d0474f9"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "1",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "42ef05b1-6bee-4491-a21a-9e3e3a7f2fc2"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "2",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "3cacbdae-6168-4c89-9dfb-4724919aa0d3"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "3",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "0e8460bc-6475-4801-9b86-3bed17540ced"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "4",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "a2e4cfbc-e349-40e3-99bc-74167cb74ffb"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "5",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "c170e51b-d7bf-49f8-b62b-2558908a4ebe"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "6",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "00d05428-73ae-4efd-b219-215aa8bc977f"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "7",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "ced812d6-8009-404e-9e85-45a4d8c62c79"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "8",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "cf093d89-1d07-494d-ac60-bd35d5c2f50c"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "9",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "4e29c7d7-3211-498f-98b6-881012759806"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "10",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "870b1e48-68a1-470f-9212-5631ea652b44"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "11",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "b47d31ca-141e-4829-b3bc-db4caae712db"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "12",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "fd0c3a95-279b-4563-b744-d426c10b6cf6"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "13",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "200596a9-fe78-4b46-ace4-32892a916a9a"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "14",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "be62944a-b015-4735-ab52-f9d9553e20da"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "15",
+              "value": {
+                "type": "constant",
+                "value": "8330d850-54db-4723-a548-04abdf7afa66"
+              },
+              "__collapse": true,
+              "__comment": false
+            },
+            "id": "7af637fd-be66-4749-8706-4186bfad0d2d"
+          }
+        ]
       },
-      "id": "7239aa88-5e10-49fb-98d7-6cda5d0474f9"
+      "id": "676fe74f-c8e1-4855-bf92-aa6ff376bddd"
     },
     {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "1",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "496",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "3ce9561a-1ab9-4fc8-ba9b-9d38ad2c271c"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "497",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "8077ce4c-b957-40fd-823a-a3bb8c3e51d9"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "498",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "e2708426-92c2-491f-ae11-de26e5de3b9a"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "499",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "532ccdc4-0bd0-4342-9478-137830586339"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "500",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "f9a59998-f308-4871-a698-7ae30acfa20c"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "501",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "46919f5c-4bb8-4981-95ef-8d0c2d9fa813"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "502",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "06a62c84-2ff6-446f-9c5c-d3f78affc2cc"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "503",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "ede70135-c76d-4d0c-bf1c-45e03ae25e37"
+          }
+        ]
       },
-      "id": "42ef05b1-6bee-4491-a21a-9e3e3a7f2fc2"
+      "id": "dfc19b3f-98dd-4506-84d0-a9065b0bb381"
     },
     {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "2",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
+      "command": "EVENT_GROUP",
+      "args": {},
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "504",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "a4ddff5a-95bd-4c04-a02c-c3e09f5282c0"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "505",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "01e688c4-7fca-4484-9284-4c8cd2ede650"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "506",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "3bd9fe2f-1a06-47e6-96cb-449bd995e177"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "507",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "0e8d0477-6cec-43ac-9106-62dfb993658d"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "508",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "22908dd5-0c01-4006-855f-c5a24a90eb33"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "509",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "7876f5be-ceb0-412c-920e-cb7699226f26"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "510",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "9a889b6a-aee3-449d-827d-c046c4be7032"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "511",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "__collapse": true
+            },
+            "id": "411ef49f-d6b7-4f0b-be20-42b24e647a15"
+          }
+        ]
       },
-      "id": "3cacbdae-6168-4c89-9dfb-4724919aa0d3"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "3",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "0e8460bc-6475-4801-9b86-3bed17540ced"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "4",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "a2e4cfbc-e349-40e3-99bc-74167cb74ffb"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "5",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "c170e51b-d7bf-49f8-b62b-2558908a4ebe"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "6",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "00d05428-73ae-4efd-b219-215aa8bc977f"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "7",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "ced812d6-8009-404e-9e85-45a4d8c62c79"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "8",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "cf093d89-1d07-494d-ac60-bd35d5c2f50c"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "9",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "4e29c7d7-3211-498f-98b6-881012759806"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "10",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "870b1e48-68a1-470f-9212-5631ea652b44"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "11",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "b47d31ca-141e-4829-b3bc-db4caae712db"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "12",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "fd0c3a95-279b-4563-b744-d426c10b6cf6"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "13",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "200596a9-fe78-4b46-ace4-32892a916a9a"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "14",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "be62944a-b015-4735-ab52-f9d9553e20da"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "15",
-        "value": {
-          "type": "constant",
-          "value": "8330d850-54db-4723-a548-04abdf7afa66"
-        },
-        "__collapse": true,
-        "__comment": false
-      },
-      "id": "7af637fd-be66-4749-8706-4186bfad0d2d"
+      "id": "c30818cd-24c7-47f0-a40d-1526ed8ec95e"
     }
   ]
 }

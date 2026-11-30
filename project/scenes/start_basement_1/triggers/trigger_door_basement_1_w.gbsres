@@ -29,7 +29,7 @@
     {
       "command": "EVENT_THREAD_START",
       "args": {
-        "variable": "T0",
+        "variable": "497",
         "__scriptTabs": "true",
         "__comment": false,
         "__collapse": false
@@ -144,7 +144,7 @@
     {
       "command": "EVENT_THREAD_STOP",
       "args": {
-        "variable": "T0"
+        "variable": "497"
       },
       "id": "7a4f3e0e-fd29-44a6-ae8c-a276eb82d2b5",
       "children": {}

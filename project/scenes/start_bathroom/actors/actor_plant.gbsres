@@ -24,7 +24,7 @@
     {
       "command": "EVENT_IF_FLAGS_COMPARE",
       "args": {
-        "variable": "146",
+        "variable": "500",
         "flag": 3,
         "__collapseElse": false,
         "__collapse": false
@@ -104,7 +104,7 @@
           {
             "command": "EVENT_ADD_FLAGS",
             "args": {
-              "variable": "146",
+              "variable": "500",
               "flag1": false,
               "flag2": false,
               "flag3": false,

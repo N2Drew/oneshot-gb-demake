@@ -82,69 +82,29 @@
       "symbol": "var_inventory_15_buffer"
     },
     {
-      "id": "144",
-      "name": "map_0_door_handle",
-      "symbol": "var_map_0_door_handle"
-    },
-    {
-      "id": "145",
-      "name": "map_1_event_counter",
-      "symbol": "var_map_1_event_counter"
-    },
-    {
-      "id": "146",
-      "name": "map_2_item_flags",
-      "symbol": "var_map_2_item_flags"
-    },
-    {
-      "id": "147",
-      "name": "map_3_save_controller",
-      "symbol": "var_map_3_save_controller"
-    },
-    {
-      "id": "148",
-      "name": "map_4_buffer",
-      "symbol": "var_map_4_buffer"
-    },
-    {
-      "id": "149",
-      "name": "map_5_buffer",
-      "symbol": "var_map_5_buffer"
-    },
-    {
-      "id": "150",
-      "name": "map_6_buffer",
-      "symbol": "var_map_6_buffer"
-    },
-    {
-      "id": "151",
-      "name": "map_7_buffer",
-      "symbol": "var_map_7_buffer"
-    },
-    {
       "id": "496",
-      "name": "util_0_counter",
-      "symbol": "var_util_0_counter"
+      "name": "util_0_loop_index",
+      "symbol": "var_util_0_loop_index"
     },
     {
       "id": "497",
-      "name": "util_1_buffer",
-      "symbol": "var_util_1_buffer"
+      "name": "util_1_thread_handle",
+      "symbol": "var_util_1_thread_handle"
     },
     {
       "id": "498",
-      "name": "util_2_buffer",
-      "symbol": "var_util_2_buffer"
+      "name": "util_2_save_controller",
+      "symbol": "var_util_2_save_controller"
     },
     {
       "id": "499",
-      "name": "util_3_buffer",
-      "symbol": "var_util_3_buffer"
+      "name": "util_3_event_counter",
+      "symbol": "var_util_3_event_counter"
     },
     {
       "id": "500",
-      "name": "util_4_buffer",
-      "symbol": "var_util_4_buffer"
+      "name": "util_4_item_flags",
+      "symbol": "var_util_4_item_flags"
     },
     {
       "id": "501",

@@ -47,7 +47,7 @@
                 {
                   "command": "EVENT_INC_VALUE",
                   "args": {
-                    "variable": "145",
+                    "variable": "499",
                     "__collapse": true
                   },
                   "id": "a607135b-a7d6-4294-bbc3-9659c419263a"
@@ -127,7 +127,7 @@
                 "type": "lt",
                 "valueA": {
                   "type": "variable",
-                  "value": "145"
+                  "value": "499"
                 },
                 "valueB": {
                   "type": "number",
@@ -212,7 +212,7 @@
           "type": "lt",
           "valueA": {
             "type": "variable",
-            "value": "145"
+            "value": "499"
           },
           "valueB": {
             "type": "number",
