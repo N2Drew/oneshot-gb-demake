@@ -36,7 +36,7 @@
         "customEventId": "676d251a-2794-4765-9972-fb512849760e",
         "$variable[V0]$": {
           "type": "variable",
-          "value": "T0"
+          "value": "507"
         },
         "__collapse": true
       },
@@ -290,7 +290,7 @@
                     "customEventId": "676d251a-2794-4765-9972-fb512849760e",
                     "$variable[V0]$": {
                       "type": "variable",
-                      "value": "T0"
+                      "value": "507"
                     },
                     "__collapse": true
                   },
