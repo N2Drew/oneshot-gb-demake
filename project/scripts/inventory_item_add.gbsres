@@ -20,11 +20,11 @@
           "type": "lt",
           "valueA": {
             "type": "variable",
-            "value": "501"
+            "value": "14"
           },
           "valueB": {
-            "type": "variable",
-            "value": "500"
+            "type": "number",
+            "value": 12
           }
         },
         "__collapseElse": true,
@@ -41,15 +41,8 @@
                 "value": "V0"
               },
               "$variable[V0]$": {
-                "type": "add",
-                "valueA": {
-                  "type": "variable",
-                  "value": "499"
-                },
-                "valueB": {
-                  "type": "variable",
-                  "value": "501"
-                }
+                "type": "variable",
+                "value": "14"
               },
               "__collapse": true
             },
@@ -58,7 +51,7 @@
           {
             "command": "EVENT_INC_VALUE",
             "args": {
-              "variable": "501",
+              "variable": "14",
               "__collapse": true
             },
             "id": "757c6f99-8bd1-4111-941e-9e8c1636f813"

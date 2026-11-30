@@ -30,20 +30,13 @@
       "args": {
         "variable": "496",
         "from": {
-          "type": "variable",
-          "value": "499"
+          "type": "number",
+          "value": 0
         },
         "comparison": "<",
         "to": {
-          "type": "add",
-          "valueA": {
-            "type": "variable",
-            "value": "499"
-          },
-          "valueB": {
-            "type": "variable",
-            "value": "501"
-          }
+          "type": "variable",
+          "value": "14"
         },
         "operation": "+=",
         "value": {
@@ -191,7 +184,7 @@
           {
             "command": "EVENT_DEC_VALUE",
             "args": {
-              "variable": "501",
+              "variable": "14",
               "__collapse": true
             },
             "id": "81385557-a449-4e11-844d-af47deac0d0a"

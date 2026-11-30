@@ -24,27 +24,13 @@
       "args": {
         "variable": "496",
         "from": {
-          "type": "add",
-          "valueA": {
-            "type": "variable",
-            "value": "499"
-          },
-          "valueB": {
-            "type": "number",
-            "value": 1
-          }
+          "type": "number",
+          "value": 0
         },
         "comparison": "<",
         "to": {
-          "type": "add",
-          "valueA": {
-            "type": "variable",
-            "value": "499"
-          },
-          "valueB": {
-            "type": "variable",
-            "value": "501"
-          }
+          "type": "variable",
+          "value": "14"
         },
         "operation": "+=",
         "value": {

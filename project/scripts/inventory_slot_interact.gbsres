@@ -227,15 +227,8 @@
                               "args": {
                                 "customEventId": "4d015382-3770-4328-9b02-aa71bd0c4276",
                                 "$variable[V0]$": {
-                                  "type": "add",
-                                  "valueA": {
-                                    "type": "variable",
-                                    "value": "499"
-                                  },
-                                  "valueB": {
-                                    "type": "variable",
-                                    "value": "V1"
-                                  }
+                                  "type": "variable",
+                                  "value": "V1"
                                 },
                                 "$variable[V1]$": {
                                   "type": "variable",

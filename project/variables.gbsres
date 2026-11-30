@@ -73,8 +73,8 @@
     },
     {
       "id": "14",
-      "name": "inventory_14_buffer",
-      "symbol": "var_inventory_14_buffer"
+      "name": "inventory_14_count",
+      "symbol": "var_inventory_14_count"
     },
     {
       "id": "15",
@@ -123,43 +123,43 @@
     },
     {
       "id": "496",
-      "name": "array_0_current_index",
-      "symbol": "var_array_0_current_index"
+      "name": "util_0_counter",
+      "symbol": "var_util_0_counter"
     },
     {
       "id": "497",
-      "name": "array_1_items_start",
-      "symbol": "var_array_1_items_start"
+      "name": "util_1_buffer",
+      "symbol": "var_util_1_buffer"
     },
     {
       "id": "498",
-      "name": "array_2_items_size",
-      "symbol": "var_array_2_items_size"
+      "name": "util_2_buffer",
+      "symbol": "var_util_2_buffer"
     },
     {
       "id": "499",
-      "name": "array_3_inventory_start",
-      "symbol": "var_array_3_inventory_start"
+      "name": "util_3_buffer",
+      "symbol": "var_util_3_buffer"
     },
     {
       "id": "500",
-      "name": "array_4_inventory_size",
-      "symbol": "var_array_4_inventory_size"
+      "name": "util_4_buffer",
+      "symbol": "var_util_4_buffer"
     },
     {
       "id": "501",
-      "name": "array_5_inventory_count",
-      "symbol": "var_array_5_inventory_count"
+      "name": "util_5_buffer",
+      "symbol": "var_util_5_buffer"
     },
     {
       "id": "502",
-      "name": "array_6_buffer",
-      "symbol": "var_array_6_buffer"
+      "name": "util_6_buffer",
+      "symbol": "var_util_6_buffer"
     },
     {
       "id": "503",
-      "name": "array_7_buffer",
-      "symbol": "var_array_7_buffer"
+      "name": "util_7_buffer",
+      "symbol": "var_util_7_buffer"
     },
     {
       "id": "504",
