@@ -108,8 +108,8 @@
     },
     {
       "id": "501",
-      "name": "util_5_buffer",
-      "symbol": "var_util_5_buffer"
+      "name": "util_5_debug",
+      "symbol": "var_util_5_debug"
     },
     {
       "id": "502",

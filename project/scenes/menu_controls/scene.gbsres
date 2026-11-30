@@ -18,6 +18,14 @@
   "autoFadeEventCollapse": true,
   "script": [
     {
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "4e10347a-3796-401f-9686-d4a711772680",
+        "__collapse": true
+      },
+      "id": "2f60a305-b2aa-4a42-bc75-3a1a88f9550e"
+    },
+    {
       "command": "EVENT_MUSIC_PLAY",
       "args": {
         "musicId": "6553887b-7c75-45f6-b987-7c42f2db3d41",
@@ -48,32 +56,37 @@
       "id": "25680b1f-4c3d-4f4d-9a39-5227d39f9683"
     },
     {
-      "command": "EVENT_AWAIT_INPUT",
+      "command": "EVENT_SET_INPUT_SCRIPT",
       "args": {
         "input": [
           "a"
         ],
-        "__collapse": true
+        "override": true,
+        "__scriptTabs": "press"
       },
-      "id": "01fffd34-9ddd-49cb-bcef-3db08113f130"
-    },
-    {
-      "command": "EVENT_SWITCH_SCENE",
-      "args": {
-        "sceneId": "d30e3cdf-fb90-407d-b4ab-58a41fcafd40",
-        "x": {
-          "type": "number",
-          "value": 0
-        },
-        "y": {
-          "type": "number",
-          "value": 0
-        },
-        "direction": "",
-        "fadeSpeed": 1,
-        "__collapse": true
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "d30e3cdf-fb90-407d-b4ab-58a41fcafd40",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": 1,
+              "__collapse": true
+            },
+            "id": "0bc37546-d121-4999-9d5d-988fde3193cd"
+          }
+        ]
       },
-      "id": "0bc37546-d121-4999-9d5d-988fde3193cd"
+      "id": "387e2ca9-cda3-4458-abcc-596903b9e6af"
     }
   ],
   "playerHit1Script": [],
