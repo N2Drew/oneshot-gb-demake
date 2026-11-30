@@ -1,11 +1,11 @@
 {
   "_resourceType": "script",
   "id": "ef33e340-0e22-44c9-b0d2-a58f446e0b13",
-  "name": "etc_game_init",
+  "name": "etc_game_setup",
   "description": "",
   "variables": {},
   "actors": {},
-  "symbol": "etc_game_init",
+  "symbol": "etc_game_setup",
   "script": [
     {
       "command": "EVENT_GROUP",

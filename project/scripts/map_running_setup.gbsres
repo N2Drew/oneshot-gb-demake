@@ -1,11 +1,11 @@
 {
   "_resourceType": "script",
   "id": "4404cf58-5847-402a-b71e-bcfd076aeb4b",
-  "name": "map_running_init",
+  "name": "map_running_setup",
   "description": "",
   "variables": {},
   "actors": {},
-  "symbol": "map_running_init",
+  "symbol": "map_running_setup",
   "script": [
     {
       "command": "EVENT_SET_TIMER_SCRIPT",

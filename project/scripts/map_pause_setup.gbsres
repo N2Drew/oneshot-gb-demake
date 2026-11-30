@@ -1,11 +1,11 @@
 {
   "_resourceType": "script",
   "id": "deef1606-53c9-4f06-bb5c-94319c5d8197",
-  "name": "map_pause_init",
+  "name": "map_pause_setup",
   "description": "",
   "variables": {},
   "actors": {},
-  "symbol": "map_pause_init",
+  "symbol": "map_pause_setup",
   "script": [
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",

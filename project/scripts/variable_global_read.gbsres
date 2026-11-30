@@ -1,7 +1,7 @@
 {
   "_resourceType": "script",
-  "id": "61671ccc-644e-49ac-b0f0-315a28cf9fce",
-  "name": "variable_global_set",
+  "id": "4d015382-3770-4328-9b02-aa71bd0c4276",
+  "name": "variable_global_read",
   "description": "",
   "variables": {
     "V0": {
@@ -11,12 +11,12 @@
     },
     "V1": {
       "id": "V1",
-      "name": "new_value",
-      "passByReference": false
+      "name": "return_value",
+      "passByReference": true
     }
   },
   "actors": {},
-  "symbol": "variable_global_set",
+  "symbol": "variable_global_read",
   "script": [
     {
       "command": "EVENT_SET_VALUE",
@@ -28,24 +28,11 @@
         },
         "__collapse": true
       },
-      "id": "ae2393df-8723-479d-bb2a-a64310edca83"
-    },
-    {
-      "command": "EVENT_SET_VALUE",
-      "args": {
-        "variable": "505",
-        "value": {
-          "type": "variable",
-          "value": "V1"
-        },
-        "__collapse": true
-      },
-      "id": "ae0e7ed1-61d7-44ae-9406-9a2c843985da"
+      "id": "20a6b4a7-cc82-47ee-bfc3-f1ad07c17dc0"
     },
     {
       "command": "EVENT_GBVM_SCRIPT",
       "args": {
-        "script": "VM_SET_INDIRECT VAR_TEMP_0_GLOBAL, VAR_TEMP_1_GLOBAL",
         "references": [
           {
             "type": "variable",
@@ -56,9 +43,22 @@
             "id": "505"
           }
         ],
-        "__comment": false
+        "script": "VM_GET_INDIRECT VAR_TEMP_1_GLOBAL, VAR_TEMP_0_GLOBAL",
+        "__collapse": false
       },
-      "id": "155dbe82-c2b3-4043-b6bb-4ff827a29d1f"
+      "id": "1a3734e1-1838-4f68-8fbc-f32220401e03"
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "V1",
+        "value": {
+          "type": "variable",
+          "value": "505"
+        },
+        "__collapse": true
+      },
+      "id": "d1328f4d-9c4d-4226-b8e1-368792e1d095"
     }
   ]
 }

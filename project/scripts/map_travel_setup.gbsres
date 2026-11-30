@@ -1,11 +1,11 @@
 {
   "_resourceType": "script",
   "id": "11b0e9d0-ceae-480b-a289-b91a13b58bb9",
-  "name": "map_travel_init",
+  "name": "map_travel_setup",
   "description": "",
   "variables": {},
   "actors": {},
-  "symbol": "map_travel_init",
+  "symbol": "map_travel_setup",
   "script": [
     {
       "command": "EVENT_COMMENT",
